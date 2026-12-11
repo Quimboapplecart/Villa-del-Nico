@@ -1,0 +1,19 @@
+VILLA DEL NICO — V2 FILE INDEX
+Last checked: 10 December 2026
+Library folder: /villadelnico.ph V2/
+
+1. 10-Dec-26-Villa-del-Nico.zip
+   Exact path: /villadelnico.ph V2/10-Dec-26-Villa-del-Nico.zip
+   Purpose: User-supplied full website/repository backup for VDN V2.
+   Size: 196,139,485 bytes.
+   Contents checked: 380 ZIP entries total, including the Git repository metadata; 70 website/site files outside .git, including HTML pages, images, 2 MP4 videos, sitemap.xml, robots.txt and CNAME.
+   Git history: latest recorded commit 10 December 2026, 08:13:53 (+0800), “Added cell number to CONTACT page”.
+   Key files checked: index.html and contact.html are present; homepage navigation links to relative contact.html.
+   CONTACT links found: telephone tel:+639660792828 and WhatsApp https://wa.me/639472337623 (each appears twice).
+   Status: Confirmed saved in Library and archive listing/content inspected. Backup preserved unchanged; not deployed to the live website.
+
+Handling notes:
+- Treat this ZIP as a source backup. Do not overwrite or modify it.
+- The archive contains a .git directory and two MP4 videos; retain the original archive intact.
+- Before editing or deploying, inspect the relevant source files and verify the approved contact details against the current approved master.
+- This Library location is the VDN V2 file store; Project attachment membership is managed separately in the ChatGPT Project interface.

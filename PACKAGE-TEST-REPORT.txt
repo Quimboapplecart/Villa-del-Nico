@@ -1,0 +1,22 @@
+VILLA DEL NICO — 2027 RATES PACKAGE
+
+OPEN THE WEBSITE
+1. Extract the Villa-del-Nico folder.
+2. Open index.html.
+
+INCLUDED
+- All six website pages: index.html, villa-rates.html, activities.html, location.html, contact.html and gallery.html.
+- Latest edited rates page: Villa Rates 25, installed as villa-rates.html.
+- Existing website photo/assets folder.
+- Six standalone bedroom photographs from the latest rates page in photos/new-bedroom-photos/.
+- Existing approved design and header reference images.
+
+CHECKS COMPLETED
+- All six HTML pages are present and parse successfully.
+- Each of the six pages contains all six navigation destinations.
+- Every local navigation destination resolves to a file included in this ZIP.
+- The six new bedroom photo files were extracted from the latest rates page and validated as readable images.
+- ZIP archive integrity verified.
+
+BROWSER LIMITATION
+Automated Chromium navigation was attempted, but this environment blocked local browser access. Therefore, this package has passed structural/link-target and archive checks, but live browser clicking and visual rendering have not been certified here.
