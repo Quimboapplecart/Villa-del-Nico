@@ -22,16 +22,6 @@ body{margin:0;background:var(--emerald);color:var(--white);font-family:Georgia,'
 main{width:min(100%,1200px);margin:0 auto;padding:0 4.5% 0}
 .video-wrap{width:100%;margin:0 auto 20px;border:2px solid #d6ad55;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 3px 12px #0006}
 video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000}
-.promo{max-width:1000px;margin:20px auto 28px;padding:22px 24px;background:linear-gradient(145deg,#00452d,#002d20);border:2px solid #d6ad55;border-radius:12px;box-shadow:0 4px 12px #0005;color:#fff}
-.promo .eyebrow{margin:0 0 4px;color:var(--pool-blue);font-size:clamp(18px,2.4vw,24px);font-weight:bold;letter-spacing:.04em}
-.promo h1{margin:0;color:#f2d278;font-size:clamp(36px,6vw,58px);line-height:1.1;font-style:italic}
-.promo .lead{margin:8px 0 16px;font-size:clamp(17px,2.2vw,22px)}
-.rates{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:12px 0 14px}
-.rate{min-width:220px;padding:12px 18px;border:1px solid #cda94e;border-radius:8px;background:#00351f}
-.rate strong{display:block;color:#f2d278;font-size:clamp(22px,3vw,28px)}
-.rate span{display:block;margin-top:3px;font-size:15px;color:#fff}
-.promo .dates{margin:12px 0 6px;color:#f2d278;font-weight:bold}
-.promo .fine{font-size:14px;line-height:1.5;margin:8px 0 0}
 .about{max-width:1050px;margin:12px auto 28px;padding:18px 24px;text-align:center;color:#f6f4e9;font:18px/1.65 Georgia,'Times New Roman',serif}
 .about h2{font:italic 700 clamp(25px,3vw,36px)/1.25 Georgia,'Times New Roman',serif;color:#f2d278;margin:0 0 18px}
 .about p{margin:0 auto 16px}.about strong{color:#f2d58a}
@@ -42,7 +32,7 @@ footer{color:#e8c77e;margin:12px auto 24px;text-align:center;font:18px/1.5 Georg
  .nav{position:relative;left:auto;right:auto;bottom:auto;margin:0 3%;padding:0 0 9px;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
  .nav a{min-height:42px;font-family:Georgia,'Times New Roman',serif;font-size:11px;font-weight:700;letter-spacing:normal;border-radius:7px;padding:4px 2px}
  .nav .rates-nav{font-size:11px;letter-spacing:normal;word-spacing:.18em}
- main{padding:0 3%}.promo{padding:17px 13px;margin:14px auto 20px}.rate{min-width:100%;padding:10px}.about{padding:15px 18px;font-size:16px;line-height:1.6}
+ main{padding:0 3%}.about{padding:15px 18px;font-size:16px;line-height:1.6}
 }
 @media(min-width:601px) and (max-width:900px){
  .site-head{aspect-ratio:2.6/1;background-size:auto 100%}
@@ -50,18 +40,6 @@ footer{color:#e8c77e;margin:12px auto 24px;text-align:center;font:18px/1.5 Georg
  .nav a{font-size:clamp(11px,1.55vw,15px);padding-left:2px;padding-right:2px}
 }
 
-/* 20% OFF: gentle gold glow and slow pulse */
-#promo-title{
-  color:var(--pool-blue) !important;
-  text-shadow:0 0 5px rgba(139,196,203,.55),0 0 12px rgba(90,160,170,.35);
-  animation:vdnOfferPulse 2.6s ease-in-out infinite;
-  transform-origin:center;
-}
-@keyframes vdnOfferPulse{
-  0%,100%{transform:scale(1);text-shadow:0 0 4px rgba(139,196,203,.45),0 0 9px rgba(90,160,170,.25)}
-  50%{transform:scale(1.07);text-shadow:0 0 10px rgba(190,230,233,.98),0 0 26px rgba(90,160,170,.85),0 0 38px rgba(50,120,130,.35)}
-}
-/* Keep the requested gentle 20% OFF pulse active on desktop and mobile. */
 
 </style>
 </head>
@@ -78,17 +56,6 @@ footer{color:#e8c77e;margin:12px auto 24px;text-align:center;font:18px/1.5 Georg
 </header>
 <main>
   <div class="video-wrap"><video controls playsinline preload="metadata" aria-label="Edited Villa del Nico video"><source src="VDN-iPhone-Test-Fresh.mp4" type="video/mp4">Your browser does not support video playback.</video></div>
-  <section class="promo" aria-labelledby="promo-title">
-    <p class="eyebrow">DECEMBER 2026 SPECIAL OFFER</p>
-    <h1 id="promo-title">20% OFF</h1>
-    <p class="lead">Enjoy a private whole-villa beachfront stay in Pagudpud.</p>
-    <div class="rates">
-      <div class="rate"><strong>₱12,000</strong><span>Monday–Thursday per night</span><span>Normally ₱15,000</span></div>
-      <div class="rate"><strong>₱12,800</strong><span>Friday–Sunday per night</span><span>Normally ₱16,000</span></div>
-    </div>
-    <p class="dates">Christmas dates included: 24 December ₱12,000 · 25 December ₱12,800</p>
-    <p class="fine">Available on remaining December 2026 dates only, subject to availability. Contact Villa del Nico directly to check dates and arrange your booking.</p>
-  </section>
   <section class="about" aria-labelledby="about-heading">
     <h2 id="about-heading">Your Private Beachfront Escape in Pagudpud</h2>
     <p>Discover Villa del Nico, a private beachfront holiday villa in Caparispisan, Pagudpud, Ilocos Norte, Philippines. Enjoy a peaceful coastal getaway with family and friends, away from crowded hotels and busy tourist areas.</p>
